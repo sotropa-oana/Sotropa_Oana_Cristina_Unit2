@@ -1,0 +1,29 @@
+Sotropa Oana Cristina 
+Sotropa.Li.Oana@student.utcluj.ro
+
+Specificații tehnice ale stației principale de lucru
+  
+Denumire componenta
+	                                                Producător                                       Parametri
+Procesor AMD Ryzen 7 7800X3D 4.2GHz box	                Cod Producator:100-100000910WOF                  Numar nuclee:8
+                                                        ROG STRIX X670E-F GAMING WIFI                    Frecventa: 4200 Mhz
+                                                        Cod Producator: KF560C30BBK2-32                  Frecventa turbo pana la: 5000 Mhz
+Placa de baza ASUS ROG STRIX X670E-F GAMING WIFI                                                         Procesoare suportate: AMD AM5 
+                                                                                                         Socket Ryzen 7000 Series        
+ Memorie Kingston FURY Beast 32GB DDR5 6000MHz                                                           Capacitate: 32 GB                                 CL30 Dual Channel Kit                                                                                    Frecventa: 6000 MHz
+                                                                                                         Tensiune alimentare: 1.4V
+
+
+Structura rețelei personale și accesul la internet
+
+
+Caracterisiticile conexiunii la rețea:
+
+I. Adresa MAC: 192.168.56.1
+II. Adresa IP: 192.168.0.119
+III. Debit la download: 46.53
+IV. Debit la upload: 91.29
+ 
+Monitorizare Resurse
+
+Utilizare CPU Utilizare Memorie Utilizare Disk

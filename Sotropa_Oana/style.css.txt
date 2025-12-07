@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    color: black; /* Scrisul general */
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.nume {
+    text-align: left;
+    border-style: solid;
+    border-width: thick;
+    border-color: black;
+    background-color: #bc8f8f;
+    color: red;
+    font-size: 2em;
+    font-style: italic;
+    font-weight: bold;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.email {
+    text-align: right;
+    font-size: 1.2em;
+    color: yellow;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+
+.specificatii {
+    text-align: right;
+    color: #9f6060;
+    margin: 30px 0;
+}
+
+.specificatii h2 {
+    text-decoration: underline;
+}
+
+.tabel {
+    border-collapse: collapse;
+    width: 50%;
+    margin: 10px 0 0 auto;
+}
+
+.tabel th, .tabel td {
+    border: 3px solid red;
+    text-align: left;
+    padding: 8px;
+    font-size: 0.9em;
+    color: black;
+}
+
+.structura {
+    background-color: #F4F4F9;
+    border: 2px solid red;
+    margin-top: 40px;
+    padding: 10px;
+}
+
+.structura h2 {
+    text-align: center;
+    text-decoration: underline;
+    color: #9f6060;
+}
+
+.structura img {
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+    border-radius: 8px;
+}
+
+.caracteristici {
+    color: #9f6060;
+    text-align: left;
+    margin-top: 10px;
+}
+
+.caracteristici h3 {
+    text-decoration: underline;
+    margin-bottom: 5px;
+}
+
+.caracteristici ul {
+    list-style-type: disc;
+    padding-left: 40px;
+    margin-top: 5px;
+}
+
+.monitorizare {
+    margin-top: 40px;
+}
+
+.monitorizare h2 {
+    text-decoration: underline;
+    color: #9f6060;
+}
+
+.monitorizare .imagini img {
+    width: 30%;
+    display: inline-block;
+    margin-right: 5px;
+    border-radius: 8px;
+}
+
+.slide-show img {
+    width: 100%;
+    border-radius: 8px;
